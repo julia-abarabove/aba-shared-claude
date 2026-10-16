@@ -73,7 +73,7 @@ Type this to Claude and press Enter:
 
 > What Asana tasks are assigned to me?
 
-Success: Claude lists tasks assigned to "Claude (on behalf of <your name>)"
+Success: Claude lists tasks assigned to "Claude/<your name>"
 (it may be an empty list, that's fine). If it asks permission to use an Asana
 tool, say yes.
 
