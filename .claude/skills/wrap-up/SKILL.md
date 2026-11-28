@@ -1,4 +1,4 @@
-﻿---
+---
 name: wrap-up
 description: End-of-chat wrap up for an ABA Claude helper. Saves up to 3 lessons from the chat to memory, asks "just you or team?", turns each team lesson into an Asana task in the "Claude lessons" project for that area's approver, and writes a carry-on note when the work continues in a new chat. Use when your human says "wrap up", "save what we learned", "carry-on note", or "new chat", or says yes when you offer to wrap up.
 ---
@@ -70,8 +70,8 @@ updated list and ask once more. Their yes here is their OK to create the tasks.
     list.
   - Add your human as a follower. **Never assign the task to anyone.** Asana assigns it
     to the area's approver by itself.
-  - If you can't see the Claude lessons project, say so: your human asks Julia to add
-    their Claude helper account to it. Give them the task text to keep until then.
+  - If your human has no Asana connection, or you can't see the Claude lessons project,
+    show the lesson text and say: "Send this to Julia on Slack." Never send it yourself.
 
 A team lesson is not a rule yet. The approver decides whether it becomes a WELL article
 or a rule. Never edit WELL, the data guide, Asana templates or any instructions yourself.
