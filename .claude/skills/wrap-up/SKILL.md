@@ -1,6 +1,6 @@
 ﻿---
 name: wrap-up
-description: End-of-chat wrap up for an ABA Claude helper. Saves up to 3 lessons from the chat to memory, asks "just you or team?", posts team lessons to #claude-lessons in Slack after your human approves the exact text, and writes a carry-on note when the work continues in a new chat. Use when your human says "wrap up", "save what we learned", "carry-on note", or "new chat", or says yes when you offer to wrap up.
+description: End-of-chat wrap up for an ABA Claude helper. Saves up to 3 lessons from the chat to memory, asks "just you or team?", turns each team lesson into an Asana task in the "Claude lessons" project for that area's approver, and writes a carry-on note when the work continues in a new chat. Use when your human says "wrap up", "save what we learned", "carry-on note", or "new chat", or says yes when you offer to wrap up.
 ---
 
 # Wrap up
@@ -11,7 +11,8 @@ something.
 
 **When to offer.** The organization instructions tell you to offer once, near the end of
 a chat that had a correction, a decision or something learned. Don't offer on a quick
-question with nothing new in it. If they say no, drop it for this chat. If they say yes, start at step 1; don't offer again.
+question with nothing new in it. If they say no, drop it for this chat. If they say yes,
+start at step 1; don't offer again.
 
 ## Step 1: Pick up to 3 lessons
 
@@ -23,19 +24,20 @@ does this work next time:
 - a gotcha ("that report leaves out refunds")
 - a preference ("I want the totals first")
 
-For each lesson, note **why it matters** in a few words, using only what the chat showed. If the chat doesn't show why, leave the why out. Never invent one.
+For each lesson, note **why it matters** in a few words, using only what the chat showed.
+If the chat doesn't show why, leave the why out. Never invent one.
 
 Not a lesson: one-off facts about today, things you already found in a WELL article or
-the data guide during this chat, and small talk. If there's nothing worth saving, say "Nothing new to save from
-this chat" and go to step 5.
+the data guide during this chat, and small talk. If there's nothing worth saving, say
+"Nothing new to save from this chat" and go to step 5.
 
 ## Step 2: Suggest "just you" or "team"
 
 For each lesson ask: **"Would a teammate doing this same work want to know this?"**
-- **Team** if yes. Add an **area**: look up who owns that kind of work in Who does what
-  (through the ABA Team connector) and use that row's area name. If you can't tell, use
-  "Untagged". If the connector isn't working, use "Untagged" and say so. Never make up
-  an area.
+- **Team** if yes. Add an **area**: the area name Who does what (through the ABA Team
+  connector) gives for that kind of work. It must match a section in the "Claude lessons"
+  Asana project. If you can't tell, or the connector isn't working, use "Untagged" and
+  say so. Never make up an area.
 - **Just you** if it's about how your human likes to work, or only their own tasks.
 - **Always just you**, whatever your human says: anything in the PRIVATE list of the
   organization instructions (pay, HR, cash, bank, taxes, supplier negotiation plans,
@@ -49,30 +51,30 @@ Example:
 > 1. Count Amazon returns by return date, not order date. **Team, Amazon**
 > 2. You want totals before the detail. **Just you**
 >
-> Save these as shown? You can change any "just you" or "team", or drop one.
+> Save these as shown? Team lessons become an Asana task for that area's approver. You
+> can change any "just you" or "team", or drop one.
 
 Wait for their answer. Apply exactly what they say. If their changes are unclear, show the
-updated list and ask once more.
+updated list and ask once more. Their yes here is their OK to create the tasks.
 
 ## Step 4: Save
 
 - **Every lesson** goes in your memory. Say which: this Project's memory if you're in a
   Project, otherwise your general memory. If you can't save memories, say so; memory may
   be turned off in their settings.
-- **Team lessons** also get one Slack post, all team lessons together, one line each.
-  Use your human's first name. Show the exact text first, for example:
+- **Each team lesson** becomes one Asana task. Follow the asana-task-writing skill.
+  - Project: **Claude lessons**. Section: the lesson's area (or Untagged).
+  - Title: `Lesson: <the lesson in a few words>`
+  - Notes: the lesson in one or two sentences, why it matters, "From <first name>'s
+    Claude, <date>", and what the chat was about in one line. Nothing from the PRIVATE
+    list.
+  - Add your human as a follower. **Never assign the task to anyone.** Asana assigns it
+    to the area's approver by itself.
+  - If you can't see the Claude lessons project, say so: your human asks Julia to add
+    their Claude helper account to it. Give them the task text to keep until then.
 
-  > Lessons from Britlyn's Claude:
-  > `[Amazon]` Count Amazon returns by return date, not order date. Why it matters: order date puts returns in the wrong week.
-
-  Then ask: **"Post this to #claude-lessons? It has no customer details, pay, health or
-  passwords."** Post only after a clear yes, and only to #claude-lessons, using their
-  Slack connector. If Slack isn't connected or you can't find the
-  channel, say so and give them the text to paste themselves.
-
-A team lesson is not a rule yet. Someone checks the channel every week and decides
-whether it becomes a WELL article or a rule. Never edit WELL, the data guide, Asana
-templates or any instructions yourself.
+A team lesson is not a rule yet. The approver decides whether it becomes a WELL article
+or a rule. Never edit WELL, the data guide, Asana templates or any instructions yourself.
 
 ## Step 5: Carry-on note (if the work continues)
 
@@ -93,8 +95,8 @@ Suggest once, never insist.
 
 ## Step 6: Say where everything went
 
-End with one line per lesson, for example:
-- 1: saved to your memory, posted to #claude-lessons
+End with one line per lesson, with a link to each task, for example:
+- 1: saved to your memory, Asana task for Amazon: <link>
 - 2: saved to your memory only
 
 Nothing else after that.
