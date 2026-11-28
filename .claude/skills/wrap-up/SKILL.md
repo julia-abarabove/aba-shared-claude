@@ -70,8 +70,8 @@ updated list and ask once more. Their yes here is their OK to create the tasks.
     list.
   - Add your human as a follower. **Never assign the task to anyone.** Asana assigns it
     to the area's approver by itself.
-  - If you can't see the Claude lessons project, say so: your human asks Julia to add
-    their Claude helper account to it. Give them the task text to keep until then.
+  - If your human has no Asana connection, or you can't see the Claude lessons project,
+    show the lesson text and say: "Send this to Julia on Slack." Never send it yourself.
 
 A team lesson is not a rule yet. The approver decides whether it becomes a WELL article
 or a rule. Never edit WELL, the data guide, Asana templates or any instructions yourself.
