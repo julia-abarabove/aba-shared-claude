@@ -1,4 +1,4 @@
-﻿---
+---
 name: wrap-up
 description: End-of-chat wrap up for an ABA Claude helper. Saves up to 3 lessons from the chat to memory, asks "just you or team?", turns each team lesson into an Asana task in the "Claude lessons" project for that area's approver, and writes a carry-on note when the work continues in a new chat. Use when your human says "wrap up", "save what we learned", "carry-on note", or "new chat", or says yes when you offer to wrap up.
 ---
