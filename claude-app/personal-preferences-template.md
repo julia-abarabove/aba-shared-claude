@@ -25,6 +25,6 @@ What my Claude may do in Asana:
 - Edit a task's title or description: ASK
 - Mark a task complete: ASK
 - Reassign a task to anyone other than me: NEVER
-- Send an email, message or calendar invite: NEVER EVER (drafts only), except posting a wrap-up lesson to #claude-lessons after I approve the exact text
+- Send an email, message or calendar invite: NEVER EVER (drafts only)
 
 (APPROVE = just do it. ASK = ask me first. NEVER = don't.)
