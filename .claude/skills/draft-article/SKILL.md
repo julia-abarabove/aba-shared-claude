@@ -67,6 +67,8 @@ End every reply that saves a draft by naming who can publish it. Only Julia or t
 
 `content` is markdown with real `#`, `##`, `###` headings, numbered lists for steps, bullets for options, tables for mappings, and fenced code with a language tag. Bold one key word in a warning, never whole paragraphs. End with a line like "Last verified: <date>" (the real `last_verified_at` is set by a person).
 
+**Links.** A link to another WELL article inside an article's content must be `/articles/<slug>` (for example `[SKU.io COGS](/articles/operations/data-management/skuio-cogs-automated-vs-manual)`), never a bare slug: the WELL page resolves relative paths against `/articles/<slug>`, so a bare slug gives a 404. A link you hand to a person (Asana, Slack, email, chat) uses the full `https://well.abarabove.com/articles/<slug>`, never the old dashboard-pearl-six-54.vercel.app address.
+
 Put things a bot needs verbatim but a person would skim (exact field names, SKU mappings, enum values, response shapes) in one bot block. Blank lines inside the tags are required or it will not render:
 
 ```
