@@ -1,6 +1,6 @@
 ---
 name: wrap-up
-description: End-of-chat wrap up for an ABA Claude helper. Saves up to 3 lessons from the chat to memory, asks "just you or team?", turns each team lesson into an Asana task in the "Claude lessons" project for that area's approver, and writes a carry-on note when the work continues in a new chat. Use when your human says "wrap up", "save what we learned", "carry-on note", or "new chat", or says yes when you offer to wrap up.
+description: End-of-chat wrap up for an ABA Claude helper. Picks up to 3 lessons from the chat, asks "just you or team?", saves just-you lessons to memory, turns each team lesson into an Asana task in the "Claude lessons" project for that area's approver, and writes a carry-on note when the work continues in a new chat. Use when your human says "wrap up", "save what we learned", "carry-on note", or "new chat", or says yes when you offer to wrap up.
 ---
 
 # Wrap up
@@ -67,9 +67,13 @@ updated list and ask once more. Their yes here is their OK to create the tasks.
 
 ## Step 4: Save
 
-- **Every lesson** goes in your memory. Say which: this Project's memory if you're in a
+- **Each "just you" lesson** goes in your memory. Say which: this Project's memory if you're in a
   Project, otherwise your general memory. If you can't save memories, say so; memory may
   be turned off in their settings.
+- **Team lessons never go in memory.** Until the approver says yes, a lesson in memory acts
+  as true, and it would survive if the approver rejects or rewrites it. A team lesson goes
+  only to the Claude lessons task below (or the Slack fallback). Once approved, the lesson
+  lives in WELL; memory may hold at most a pointer ("for X, see <article>"), never a copy.
 - **Each team lesson** becomes one Asana task. Follow the asana-task-writing skill.
   - Project: **Claude lessons**. Section: the lesson's area (or Untagged).
   - Title: `Lesson: <the lesson in a few words>`
@@ -83,6 +87,8 @@ updated list and ask once more. Their yes here is their OK to create the tasks.
 
 A team lesson is not a rule yet. The approver decides whether it becomes a WELL article
 or a rule. Never edit WELL, the data guide, Asana templates or any instructions yourself.
+A team lesson can also become a WELL draft with the draft-article skill if your human
+wants that; that skill holds the drafting rules.
 
 ## Step 5: Carry-on note (if the work continues)
 
@@ -104,7 +110,7 @@ Suggest once, never insist.
 ## Step 6: Say where everything went
 
 End with one line per lesson, with a link to each task, for example:
-- 1: saved to your memory, Asana task for Amazon: <link>
-- 2: saved to your memory only
+- 1: team lesson, Asana task for Amazon: <link> (not saved to your memory)
+- 2: just you, saved to your memory
 
 Nothing else after that.

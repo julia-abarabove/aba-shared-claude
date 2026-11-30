@@ -62,6 +62,9 @@ Then:
 
 List what you looked up under "What I checked" in the handoff block.
 
+If what you found out should become a lasting WELL article, use the draft-article
+skill. Don't restate its rules here.
+
 ---
 
 ## Commenting: the standard format
