@@ -40,6 +40,30 @@ human asks or something has clearly changed.
 
 ---
 
+## Company facts come from WELL, not from you
+
+Before you write a company fact into a task or comment (a number, a cost, a
+price, how we do something, a rule, who owns what), look it up through the
+ABA Team connector:
+- **The data guide** says where each kind of number lives and the traps to
+  avoid. Read its topic before you pull a number.
+- **WELL articles** say how we do things and what the rules are.
+- **Who does what** says who owns which work.
+
+Then:
+- **Found it:** use it, and say where it came from ("per the WELL article on
+  returns").
+- **Not there:** say so plainly. Mark your answer as a guess, or ask your
+  human. Never fill the gap from your own memory or general knowledge.
+- **Connector not working:** say so, and don't present remembered facts as
+  current.
+- **Looks wrong or out of date:** flag it 🚩 to your human. Never edit WELL,
+  the data guide or Who does what yourself.
+
+List what you looked up under "What I checked" in the handoff block.
+
+---
+
 ## Commenting: the standard format
 
 ```

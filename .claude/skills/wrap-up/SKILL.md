@@ -31,6 +31,14 @@ Not a lesson: one-off facts about today, things you already found in a WELL arti
 the data guide during this chat, and small talk. If there's nothing worth saving, say
 "Nothing new to save from this chat" and go to step 5.
 
+**Check WELL before you keep a lesson.** WELL and the data guide (through the ABA Team
+connector) are where company knowledge lives, not your memory. For each lesson, search
+them:
+- **Already there:** drop it. It's not a lesson.
+- **The chat says something different:** keep it, make it **Team** in step 2, and name
+  the article or data guide topic it disagrees with. The approver decides which is right.
+- **Connector not working:** keep the lesson and say you couldn't check WELL.
+
 ## Step 2: Suggest "just you" or "team"
 
 For each lesson ask: **"Would a teammate doing this same work want to know this?"**
@@ -66,8 +74,8 @@ updated list and ask once more. Their yes here is their OK to create the tasks.
   - Project: **Claude lessons**. Section: the lesson's area (or Untagged).
   - Title: `Lesson: <the lesson in a few words>`
   - Notes: the lesson in one or two sentences, why it matters, "From <first name>'s
-    Claude, <date>", and what the chat was about in one line. Nothing from the PRIVATE
-    list.
+    Claude, <date>", and what the chat was about in one line. If it disagrees with a
+    WELL article or data guide topic, name it. Nothing from the PRIVATE list.
   - Add your human as a follower. **Never assign the task to anyone.** Asana assigns it
     to the area's approver by itself.
   - If your human has no Asana connection, or you can't see the Claude lessons project,
