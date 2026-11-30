@@ -2,7 +2,9 @@
 """Build claude-app/<skill>.zip for each skill uploaded to claude.ai.
 
 Each zip holds exactly one entry, "<name>/SKILL.md" (forward slashes).
-Refuses a SKILL.md that starts with a byte-order mark or contains an em dash.
+Refuses a SKILL.md that starts with a byte-order mark, contains an em dash, or has a
+top-level frontmatter key other than name, description, license, allowed-tools, metadata
+(claude.ai skill upload rejects any other key).
 asana-safe-writes is a Claude Code kit skill, not uploaded, so it is not listed.
 """
 import sys
@@ -13,6 +15,23 @@ SKILLS = ["wrap-up", "asana-task-writing", "draft-article"]
 
 ROOT = Path(__file__).resolve().parent.parent
 EM_DASH = chr(0x2014)
+ALLOWED_KEYS = {"name", "description", "license", "allowed-tools", "metadata"}
+
+
+def bad_frontmatter_keys(text: str) -> list:
+    """Top-level keys in the leading --- block that claude.ai would reject."""
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != "---":
+        return ["(no frontmatter)"]
+    bad = []
+    for line in lines[1:]:
+        if line.strip() == "---":
+            return bad
+        if line and not line[0].isspace() and ":" in line:
+            key = line.split(":", 1)[0].strip()
+            if key not in ALLOWED_KEYS:
+                bad.append(key)
+    return bad + ["(frontmatter not closed)"]
 
 
 def main() -> int:
@@ -31,6 +50,10 @@ def main() -> int:
             continue
         if EM_DASH in data.decode("utf-8"):
             problems.append(f"{src}: contains an em dash; use a comma, colon or period")
+            continue
+        bad = bad_frontmatter_keys(data.decode("utf-8"))
+        if bad:
+            problems.append(f"{src}: frontmatter key not allowed by claude.ai upload: {', '.join(bad)}")
             continue
         todo.append((name, data))
     if problems:

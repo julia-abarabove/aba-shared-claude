@@ -82,8 +82,20 @@ updated list and ask once more. Their yes here is their OK to create the tasks.
     WELL article or data guide topic, name it. Nothing from the PRIVATE list.
   - Add your human as a follower. **Never assign the task to anyone.** Asana assigns it
     to the area's approver by itself.
-  - If your human has no Asana connection, or you can't see the Claude lessons project,
-    show the lesson text and say: "Send this to Julia on Slack." Never send it yourself.
+  - **Most teammates have no Asana connection, so this is the normal path, not an edge
+    case.** If your human has no Asana connection, or you can't see the Claude lessons
+    project, give them a copy-ready block like this, one per lesson:
+
+    ```
+    Team lesson for Julia (from <first name>'s Claude, <date>)
+    Area: <area or Untagged>
+    Lesson: <one or two sentences>
+    Why it matters: <only if the chat showed it>
+    Chat was about: <one line>
+    ```
+
+    Then say: "Copy this and send it to Julia on Slack." Claude never sends it.
+    Nothing from the PRIVATE list goes in the block.
 
 A team lesson is not a rule yet. The approver decides whether it becomes a WELL article
 or a rule. Never edit WELL, the data guide, Asana templates or any instructions yourself.
