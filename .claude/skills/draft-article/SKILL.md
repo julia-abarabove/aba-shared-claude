@@ -2,12 +2,12 @@
 name: draft-article
 description: Write, draft, document or update a WELL article (the team knowledge base at well.abarabove.com/articles, table aba_core.articles). Use when your human says "write a WELL article", "draft an article", "document this", "update the WELL article on X", "turn this into an article", "save this for the team", "add this to WELL", "SOP" or "how do we X article". You write a DRAFT only; a named approver publishes it. Not for confidential or founder-only runbooks, and not for dated work logs.
 metadata:
-  version: 2026-11-30.2
+  version: 2026-11-30.3
 ---
 
 # Draft a WELL article
 
-Version: 2026-11-30.2. If anyone asks which version of this skill you are using, say that line.
+Version: 2026-11-30.3. If anyone asks which version of this skill you are using, say that line.
 
 This is the one place the drafting rules live. Other skills and instructions point here; they do not copy these rules. You write a **draft**. A person with approval rights reads it and publishes it on the WELL site. You cannot publish, retire, supersede or verify an article, and you never say an article is "live" or "published". It is a draft until the approver publishes it.
 
@@ -72,6 +72,8 @@ End every reply that saves a draft by naming who can publish it. Only Julia or t
 ## Body shape
 
 `content` is markdown with real `#`, `##`, `###` headings, numbered lists for steps, bullets for options, tables for mappings, and fenced code with a language tag. Bold one key word in a warning, never whole paragraphs. End with a line like "Last verified: <date>" (the real `last_verified_at` is set by a person).
+
+**How-to (SOP) articles.** The summary starts "Use this SOP when ...". Steps are a numbered list, each step starting with the action. End with a "What can go wrong" section: a bulleted list where each item is a bold problem, a colon, then what to do (for example "**The export is empty:** re-run it after the sync finishes"). Use a colon, never a dash or an em dash.
 
 **Links.** A link to another WELL article inside an article's content must be `/articles/<slug>`, where the slug includes the area and subarea (for example `[SKU.io COGS](/articles/operations/data-management/skuio-cogs-automated-vs-manual)`), never a bare slug: the WELL page resolves relative paths against `/articles/<slug>`, so a bare slug gives a 404. A link you hand to a person (Asana, Slack, email, chat) uses the full `https://well.abarabove.com/articles/<slug>`, never the old dashboard-pearl-six-54.vercel.app address.
 
