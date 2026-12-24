@@ -11,7 +11,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-SKILLS = ["wrap-up", "asana-task-writing", "draft-article"]
+SKILLS = ["wrap-up", "asana-task-writing", "draft-article", "triage-hello-inbox"]
 
 ROOT = Path(__file__).resolve().parent.parent
 EM_DASH = chr(0x2014)
