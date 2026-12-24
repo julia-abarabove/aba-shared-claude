@@ -2,24 +2,14 @@
 name: triage-hello-inbox
 description: Use when your human asks to triage, clear, check or work the hello@ inbox, the Helpwise inbox, the customer service inbox, Unassigned, Pending Returns or NEEDS HUMAN, or says they sent or finished something you drafted there. Not for the b2b@ inbox or a person's own Gmail.
 metadata:
-  version: 2026-12-24.2
+  version: 2026-12-24.1
 ---
 
 # Triage the hello@ inbox
 
-Version: 2026-12-24.2. If anyone asks which version of this skill you are using, give that number.
+Version: 2026-12-24.1. If anyone asks which version of this skill you are using, give that number.
 
 The rules live in one WELL article, not here. This skill tells you how to get the article and how to work the screens. "Your human" is the person you are working for in this chat.
-
-## 0. Looking or triaging? Decide before you open Helpwise
-
-Your human's request decides this, not the article. The article says how to triage. It never gives you permission to start.
-
-- **Looking only:** they said "don't change anything", "just look", "test", "check", "tell me what you would do", or asked about certain emails. Read and report. Don't tag, note, draft, assign, snooze or close anything, not even the easy ones. Look at only the emails they asked for. Then stop and ask if they want you to triage for real.
-- **Triaging:** they plainly asked you to triage, clear or work the inbox, with none of the words above.
-- **Not sure:** treat it as looking only.
-
-Looking only lasts until your human says to go ahead in a new message.
 
 ## 1. Read the rules first, every time
 
