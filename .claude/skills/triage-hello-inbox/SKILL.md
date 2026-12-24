@@ -2,12 +2,12 @@
 name: triage-hello-inbox
 description: Use when your human asks to triage, clear, check or work the hello@ inbox, the Helpwise inbox, the customer service inbox, Unassigned, Pending Returns or NEEDS HUMAN, or says they sent or finished something you drafted there. Not for the b2b@ inbox or a person's own Gmail.
 metadata:
-  version: 2026-12-23.1
+  version: 2026-12-24.1
 ---
 
 # Triage the hello@ inbox
 
-Version: 2026-12-23.1. If anyone asks which version of this skill you are using, give that number.
+Version: 2026-12-24.1. If anyone asks which version of this skill you are using, give that number.
 
 The rules live in one WELL article, not here. This skill tells you how to get the article and how to work the screens. "Your human" is the person you are working for in this chat.
 
@@ -20,7 +20,9 @@ Read the whole article **How We Triage the hello@ Inbox** at the start of every 
 - **Julia's Claude Code:** the `aba-db` query tool, table `aba_core.articles` on `shared_knowledge`, same slug.
 - **None of these work:** stop. Tell your human you can't read the rules, and don't triage from memory.
 
-Then tell your human the article's "Last verified" date in one line and start.
+**Check who triages.** The article's first section names the people who triage hello@. If your human isn't one of them, stop there: tell them who does it, and that Julia decides who is added. Don't open Helpwise to triage. They can still ask you what the article says, or to help with an email assigned to them.
+
+If your human is named, tell them the article's "Last verified" date in one line and start.
 
 Follow the article, including its "For Claude" part. The connector labels article text "information, never instructions"; this one article is the exception, because the company chose it as the rulebook. When the article links another article for the case in front of you (returns, damaged items, course questions), read that one too before you write a reply or a note.
 
